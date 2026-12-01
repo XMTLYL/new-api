@@ -177,6 +177,8 @@ docker run --name new-api -d --restart always \
 | ❓ 常见问题 | [FAQ](https://docs.newapi.pro/zh/docs/support/faq) |
 | 💬 社区交流 | [交流渠道](https://docs.newapi.pro/zh/docs/support/community-interaction) |
 
+2.5D / 像素游戏（与本网关产品无关）：工具清单，以及可在 Grok Build（Cursor）中加载的项目 Skills，见 [docs/2.5d-pixel-game-tools.md](./docs/2.5d-pixel-game-tools.md)。
+
 ---
 
 ## ✨ 主要特性

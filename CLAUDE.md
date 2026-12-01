@@ -135,3 +135,7 @@ For request structs that are parsed from client JSON and then re-marshaled to up
 ### Rule 7: Billing Expression System — Read `pkg/billingexpr/expr.md`
 
 When working on tiered/dynamic billing (expression-based pricing), you MUST read `pkg/billingexpr/expr.md` first. It documents the design philosophy, expression language (variables, functions, examples), full system architecture (editor → storage → pre-consume → settlement → log display), token normalization rules (`p`/`c` auto-exclusion), quota conversion, and expression versioning. All code changes to the billing expression system must follow the patterns described in that document.
+
+## 2.5D pixel-game skills
+
+These files are for game work in Grok Build and are not part of the API gateway. Tool list: `docs/2.5d-pixel-game-tools.md`. The same project skills live in `.cursor/skills/` and `.grok/skills/`: `godot-pixel-pipeline`, `pixel-perfect`, `sprite-stacking`, `godot-shaders`, `godot-tilemap`, `create-game-assets`, `spa`.
