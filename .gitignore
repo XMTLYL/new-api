@@ -24,7 +24,9 @@ tiktoken_cache
 .cache
 plans
 .claude
-.cursor
+.cursor/*
+# 版本化 Grok Build / Cursor 项目 Skills；其余 .cursor 本地状态仍忽略
+!.cursor/skills/
 
 electron/node_modules
 electron/dist

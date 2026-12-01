@@ -177,6 +177,8 @@ docker run --name new-api -d --restart always \
 | ❓ FAQ | [FAQ](https://docs.newapi.pro/en/docs/support/faq) |
 | 💬 Community Interaction | [Communication Channels](https://docs.newapi.pro/en/docs/support/community-interaction) |
 
+2.5D / pixel-game notes for Grok Build (Cursor), separate from this API gateway: [docs/2.5d-pixel-game-tools.md](./docs/2.5d-pixel-game-tools.md).
+
 ---
 
 ## ✨ Key Features
